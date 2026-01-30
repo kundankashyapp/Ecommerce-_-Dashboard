@@ -1,1 +1,2 @@
 # Ecommerce-_-Dashboard
+This Sales Dashboard is built using Power BI with Sales and Orders CSV files. It provides a clear overview of business performance through interactive visuals. The dashboard includes a line chart to analyze sales trends over time, a donut chart to show sales distribution by category or payment mode, and KPI cards to display total sales, total orders, and key insights. This project helps in understanding sales patterns, customer behavior, and supports data-driven decision making.
